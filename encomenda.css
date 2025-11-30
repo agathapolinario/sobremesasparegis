@@ -1,0 +1,77 @@
+:root {
+  --texto: #00000C;
+  --corPrincipal: #4BC3F2;
+  --corSecundaria: #4BD4F2;
+  --vermelho: #F2385A;
+  --branco: #F2F2F2;
+  --bg: #fff;
+  --radius: 12px;
+  --sombra: 0 6px 18px rgba(0,0,0,0.08);
+  --max-largura: 1100px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--texto);
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.container {
+  max-width: var(--max-largura);
+  margin: 0 auto;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: var(--corPrincipal);
+}
+
+.form-box {
+  background: var(--branco);
+  padding: 20px;
+  border-radius: var(--radius);
+  box-shadow: var(--sombra);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+label {
+  font-weight: bold;
+  font-size: 15px;
+}
+
+input,
+select,
+textarea {
+  padding: 12px;
+  border-radius: var(--radius);
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--corPrincipal);
+}
+
+button {
+  background: var(--corPrincipal);
+  color: var(--bg);
+  border: none;
+  padding: 14px;
+  font-size: 16px;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: var(--corSecundaria);
+}

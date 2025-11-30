@@ -1,0 +1,278 @@
+/* ===========================
+   VARIÁVEIS DE CORES E PADRÕES
+=========================== */
+:root {
+    --texto: #00000C;
+    --corPrincipal: #4BC3F2;
+    --corSecundaria: #4BD4F2;
+    --vermelho: #F2385A;
+    --branco: #F2F2F2;
+    --bg: #FFFFFF;
+
+    --radius: 12px;
+    --sombra: 0 6px 18px rgba(0,0,0,0.12);
+    --max-largura: 1100px;
+}
+
+/* ===========================
+   GERAL
+=========================== */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--bg);
+    color: var(--texto);
+    line-height: 1.5;
+}
+
+.container {
+    max-width: var(--max-largura);
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+/* ===========================
+   HERO
+=========================== */
+.pedidos-hero {
+    background: var(--corPrincipal);
+    padding: 60px 0;
+    text-align: center;
+    color: var(--branco);
+}
+
+.titulo-pagina {
+    font-size: 2.2rem;
+    font-weight: 600;
+}
+
+.subtitulo-pagina {
+    margin-top: 10px;
+    font-size: 1rem;
+    opacity: .9;
+}
+
+/* ===========================
+   SEÇÃO DE PRODUTOS
+=========================== */
+.secao-produtos {
+    padding: 60px 0;
+}
+
+.secao-topo {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.etapa-badge {
+    background: var(--corPrincipal);
+    color: var(--branco);
+    padding: 6px 14px;
+    border-radius: var(--radius);
+    font-size: .9rem;
+}
+
+.lista-produtos {
+    display: grid;
+    gap: 24px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.produto-card {
+    background: var(--branco);
+    border-radius: var(--radius);
+    box-shadow: var(--sombra);
+    padding: 16px;
+    transition: .2s;
+}
+
+.produto-card:hover {
+    transform: translateY(-4px);
+}
+
+.produto-destaque {
+    background: var(--vermelho);
+    color: white;
+    padding: 4px 10px;
+    border-radius: var(--radius);
+    font-size: .8rem;
+}
+
+.produto-imagem img {
+    width: 100%;
+    border-radius: var(--radius);
+}
+
+.preco-base {
+    margin: 10px 0;
+    font-weight: 600;
+}
+
+.botao-selecionar {
+    width: 100%;
+    padding: 10px;
+    background: var(--corPrincipal);
+    border: none;
+    color: white;
+    border-radius: var(--radius);
+    cursor: pointer;
+    font-weight: 600;
+}
+.botao-selecionar a{
+    text-decoration: none;
+    color: var(--branco);
+}
+/* ===========================
+   PERSONALIZAÇÃO
+=========================== */
+.secao-personalizacao {
+    padding: 60px 0;
+}
+
+.personalizacao-box {
+    display: grid;
+    gap: 30px;
+    grid-template-columns: 1fr 1fr;
+}
+
+/* PREVIEW */
+.produto-preview {
+    background: var(--branco);
+    padding: 20px;
+    border-radius: var(--radius);
+    box-shadow: var(--sombra);
+}
+
+.preview-topo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.botao-voltar {
+    padding: 8px 14px;
+    border-radius: var(--radius);
+    border: none;
+    background: var(--corPrincipal);
+    color: white;
+    cursor: pointer;
+}
+
+.preview-img img {
+    width: 100%;
+    margin-top: 18px;
+    border-radius: var(--radius);
+}
+
+.preview-info {
+    margin-top: 20px;
+}
+
+.preview-preco,
+.preview-prazo {
+    background: #f9f9f9;
+    padding: 10px;
+    border-radius: var(--radius);
+    margin-bottom: 10px;
+}
+
+.valor {
+    font-weight: 600;
+    color: var(--corPrincipal);
+}
+
+/* RESUMO DO PEDIDO */
+.resumo-pedido {
+    margin-top: 20px;
+}
+
+.resumo-pedido ul {
+    padding-left: 20px;
+}
+
+/* BOTÕES */
+.preview-botoes {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.botao-whatsapp {
+    background: #25D366;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: var(--radius);
+    cursor: pointer;
+}
+
+.botao-novo {
+    background: var(--corSecundaria);
+    color: black;
+    border: none;
+    padding: 10px;
+    border-radius: var(--radius);
+    cursor: pointer;
+}
+
+/* ===========================
+   FORMULÁRIO
+=========================== */
+.form-personalizacao {
+    background: var(--branco);
+    padding: 20px;
+    border-radius: var(--radius);
+    box-shadow: var(--sombra);
+}
+
+.form-bloco {
+    margin-bottom: 30px;
+}
+
+.form-campo {
+    display: flex;
+    flex-direction: column;
+    margin-top: 15px;
+}
+
+.form-campo input,
+.form-campo textarea {
+    padding: 12px;
+    border-radius: var(--radius);
+    border: 1px solid #DDD;
+}
+
+/* BOTÕES DO FORM */
+.form-botoes {
+    display: flex;
+    gap: 10px;
+}
+
+.botao-orcamento {
+    background: var(--vermelho);
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: var(--radius);
+    cursor: pointer;
+    width: 50%;
+}
+
+.botao-finalizar {
+    background: var(--corPrincipal);
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: var(--radius);
+    cursor: pointer;
+    width: 50%;
+}
+
+/* ===========================
+   RESPONSIVO
+=========================== */
+@media (max-width: 860px) {
+    .personalizacao-box {
+        grid-template-columns: 1fr;
+    }
+}

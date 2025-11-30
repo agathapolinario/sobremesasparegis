@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personalizar Pedido</title>
+    <link rel="stylesheet" href="encomenda.css">
+</head>
+
+<body>
+
+    <header class="topo">
+        <h1>Personalizar Seu Pedido</h1>
+        <p>Escolha o tamanho, sabor e detalhes do seu bolo</p>
+    </header>
+
+    <main class="conteudo">
+
+        <form class="form-personalizar">
+
+            <!-- Tamanho do bolo -->
+            <section class="campo">
+                <label for="tamanho">Tamanho do Bolo</label>
+                <select id="tamanho" name="tamanho">
+                    <option value="">Selecione...</option>
+                    <option value="pequeno">Pequeno (15cm)</option>
+                    <option value="medio">Médio (20cm)</option>
+                    <option value="grande">Grande (25cm)</option>
+                </select>
+            </section>
+
+            <!-- Sabor -->
+            <section class="campo">
+                <label for="sabor">Sabor do Bolo</label>
+                <select id="sabor" name="sabor">
+                    <option value="">Selecione...</option>
+                    <option value="chocolate">Chocolate</option>
+                    <option value="baunilha">Baunilha</option>
+                    <option value="red-velvet">Red Velvet</option>
+                    <option value="ninho">Ninho</option>
+                </select>
+            </section>
+
+            <!-- Recheio -->
+            <section class="campo">
+                <label for="recheio">Recheio</label>
+                <select id="recheio" name="recheio">
+                    <option value="">Selecione...</option>
+                    <option value="brigadeiro">Brigadeiro</option>
+                    <option value="beijinho">Beijinho</option>
+                    <option value="ninho-morango">Ninho com Morango</option>
+                    <option value="doce-de-leite">Doce de Leite</option>
+                </select>
+            </section>
+
+            <!-- Cobertura -->
+            <section class="campo">
+                <label for="cobertura">Cobertura</label>
+                <select id="cobertura" name="cobertura">
+                    <option value="">Selecione...</option>
+                    <option value="chantilly">Chantilly</option>
+                    <option value="ganache">Ganache</option>
+                    <option value="buttercream">Buttercream</option>
+                </select>
+            </section>
+
+            <!-- Adicionais -->
+            <section class="campo">
+                <label>Adicionais</label>
+
+                <div class="opcoes">
+                    <label><input type="checkbox" name="adicionais" value="morango"> Morango</label>
+                    <label><input type="checkbox" name="adicionais" value="kitkat"> KitKat</label>
+                    <label><input type="checkbox" name="adicionais" value="confete"> Confete</label>
+                    <label><input type="checkbox" name="adicionais" value="nutella"> Nutella</label>
+                </div>
+            </section>
+
+            <!-- Observações -->
+            <section class="campo">
+                <label for="obs">Observações</label>
+                <textarea id="obs" name="obs" rows="4" placeholder="Alguma preferência ou informação extra?"></textarea>
+            </section>
+            <button type="submit" class="personalizarBtn">Confirmar Pedido</button>
+
+        </form>
+
+    </main>
+    <script src="encomenda.js"></script>
+</body>
+</html>
